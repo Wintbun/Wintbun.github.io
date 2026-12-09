@@ -6,6 +6,7 @@ import BaseHead from '@/components/BaseHead.astro'
 import Icon from '@/components/NavigationIcon.astro'
 import PortalWidgets from '@/components/PortalWidgets.astro'
 import WallpaperPicker from '@/components/WallpaperPicker.astro'
+import Workbench from '@/components/Workbench.astro'
 
 import '@/assets/styles/navigation.css'
 import '@/assets/styles/glass.css'
@@ -150,6 +151,7 @@ const tone = (name: string) =>
           这里只展示各分类的前 12 条，开启 JavaScript 后可搜索与浏览全部 3306 个站点。
         </p></noscript
       >
+      <Workbench />
       <main id='navigation-content' class='portal-content'>
         <div class='portal-toolbar'>
           <div>
@@ -194,50 +196,60 @@ const tone = (name: string) =>
                   .filter((link) => link.subcategory === group.tabs[0])
                   .slice(0, 12)
                   .map((link) => (
-                    <a
-                      class='portal-entry'
-                      href={link.url}
-                      target='_blank'
-                      rel='noopener noreferrer'
-                      title={
-                        link.name +
-                        ' · ' +
-                        link.url +
-                        (link.sourceCount
-                          ? ' · ' + link.sourceCount + ' 站收录：' + link.sources.join('、')
-                          : '')
-                      }
-                      data-source-count={link.sourceCount}
-                      data-category={group.name}
-                      data-subcategory={link.subcategory}
-                    >
-                      <span class:list={['entry-icon', tone(link.name)]}>
-                        <span aria-hidden='true'>{link.mark}</span>
-                        <img
-                          src={
-                            'https://icons.duckduckgo.com/ip3/' +
-                            new URL(link.url).hostname +
-                            '.ico'
-                          }
-                          width='25'
-                          height='25'
-                          alt=''
-                          loading='lazy'
-                          decoding='async'
-                          referrerpolicy='no-referrer'
-                        />
-                      </span>
-                      <span class='entry-text'>
-                        <strong>{link.name}</strong>
-                        <small class='entry-subcategory'>
-                          {link.sourceCount > 1 ? link.sourceCount + '站收录 · ' : ''}
-                          {link.subcategory}
-                        </small>
-                      </span>
-                      <span class='entry-arrow'>
-                        <Icon name='chevron' size={11} />
-                      </span>
-                    </a>
+                    <div class='entry-shell'>
+                      <a
+                        class='portal-entry'
+                        href={link.url}
+                        target='_blank'
+                        rel='noopener noreferrer'
+                        title={
+                          link.name +
+                          ' · ' +
+                          link.url +
+                          (link.sourceCount
+                            ? ' · ' + link.sourceCount + ' 站收录：' + link.sources.join('、')
+                            : '')
+                        }
+                        data-source-count={link.sourceCount}
+                        data-category={group.name}
+                        data-subcategory={link.subcategory}
+                      >
+                        <span class:list={['entry-icon', tone(link.name)]}>
+                          <span aria-hidden='true'>{link.mark}</span>
+                          <img
+                            src={
+                              'https://icons.duckduckgo.com/ip3/' +
+                              new URL(link.url).hostname +
+                              '.ico'
+                            }
+                            width='25'
+                            height='25'
+                            alt=''
+                            loading='lazy'
+                            decoding='async'
+                            referrerpolicy='no-referrer'
+                          />
+                        </span>
+                        <span class='entry-text'>
+                          <strong>{link.name}</strong>
+                          <small class='entry-subcategory'>
+                            {link.sourceCount > 1 ? link.sourceCount + '站收录 · ' : ''}
+                            {link.subcategory}
+                          </small>
+                        </span>
+                        <span class='entry-arrow'>
+                          <Icon name='chevron' size={11} />
+                        </span>
+                      </a>
+                      <button
+                        class='entry-pin'
+                        type='button'
+                        aria-label={'将 ' + link.name + ' 加入当前清单'}
+                        aria-pressed='false'
+                      >
+                        ＋
+                      </button>
+                    </div>
                   ))}
               </div>
               <button

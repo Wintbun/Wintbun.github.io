@@ -1,0 +1,54 @@
+---
+import '@/assets/styles/workbench.css'
+---
+
+<details id='workbench' class='workbench'>
+  <summary
+    ><span>工作台 <small id='workbench-count'>0</small></span><span class='workbench-summary-hint'
+      >把网站按任务排成清单</span
+    ></summary
+  >
+  <div class='workbench-body'>
+    <p class='workbench-intro'>
+      点击网站旁的「＋」加入清单。按使用顺序排列，写下用途；下次打开还能接着用。清单保存在此浏览器。
+    </p>
+    <div class='workbench-heading'>
+      <label>当前清单 <select id='workbench-select' aria-label='当前清单'></select></label>
+      <label class='workbench-name'
+        >名称 <input id='workbench-name' maxlength='36' aria-label='清单名称' /></label
+      >
+      <span id='workbench-progress'></span>
+      <a id='workbench-next' class='workbench-next' target='_blank' rel='noopener noreferrer' hidden
+        >打开下一步 ↗</a
+      >
+    </div>
+    <ol id='workbench-items' aria-label='清单步骤'></ol>
+    <p id='workbench-empty'>清单还是空的。先从下面选几个网站。</p>
+    <div class='workbench-actions'>
+      <button type='button' id='workbench-reset'>重置完成状态</button>
+      <button type='button' id='workbench-share'>复制分享链接（含备注）</button>
+      <button type='button' id='workbench-export'>导出备份</button>
+      <button type='button' id='workbench-delete'>删除此清单</button>
+      <button type='button' id='workbench-undo' hidden>撤销删除</button>
+      <label class='workbench-import'
+        >导入备份<input type='file' id='workbench-import' accept='.json,application/json' /></label
+      >
+    </div>
+    <form id='workbench-new' class='workbench-new'>
+      <label class='sr-only' for='workbench-new-name'>新清单名称</label><input
+        id='workbench-new-name'
+        maxlength='36'
+        placeholder='新清单名称，例如：查资料'
+        required
+      /><button type='submit'>新建清单</button>
+    </form>
+    <div id='workbench-incoming' class='workbench-incoming' hidden>
+      <p id='workbench-incoming-description'></p><ul id='workbench-incoming-sites'></ul><button
+        type='button'
+        id='workbench-accept'>导入这份清单</button
+      ><button type='button' id='workbench-dismiss'>忽略</button>
+    </div>
+    <p id='workbench-status' class='workbench-status' role='status' aria-live='polite'></p>
+  </div>
+</details>
+<script src='../scripts/workbench.ts'></script>

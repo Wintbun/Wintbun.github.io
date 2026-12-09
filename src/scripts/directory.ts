@@ -85,7 +85,16 @@ function card(entry: Entry) {
     { once: true }
   )
   image.src = 'https://icons.duckduckgo.com/ip3/' + new URL(entry.url).hostname + '.ico'
-  return element
+  const shell = document.createElement('div')
+  shell.className = 'entry-shell'
+  const pin = document.createElement('button')
+  pin.type = 'button'
+  pin.className = 'entry-pin'
+  pin.textContent = '＋'
+  pin.setAttribute('aria-label', '将 ' + entry.name + ' 加入当前清单')
+  pin.setAttribute('aria-pressed', 'false')
+  shell.append(element, pin)
+  return shell
 }
 function render(section: HTMLElement, append = false) {
   const entries = matches.get(section) || []
@@ -96,6 +105,7 @@ function render(section: HTMLElement, append = false) {
   entries.slice(start, limit).forEach((entry) => fragment.append(card(entry)))
   if (append) grid.append(fragment)
   else grid.replaceChildren(fragment)
+  document.dispatchEvent(new Event('directory:render'))
   const more = section.querySelector<HTMLButtonElement>('.load-more')!
   more.hidden = entries.length <= limit
   more.firstChild!.textContent = `显示更多 · 还有 ${Math.max(0, entries.length - limit)} 个 `
