@@ -152,6 +152,8 @@ body.portal {
   font-size: 14px;
 }
 .portal-search button {
+  flex: 0 0 auto;
+  white-space: nowrap;
   padding: 9px 19px;
   border-radius: 4px;
   background: var(--portal-accent);
