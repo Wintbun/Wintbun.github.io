@@ -1,16 +1,96 @@
 ---
-const wallpapers = [{id: 'mountain', name: '山湖晨光'}, {id: 'forest', name: '雾林秘境'}, {id: 'lake', name: '翡翠湖畔'}]
+const wallpapers = [
+  { id: 'coast', name: '海岸' },
+  { id: 'dunes', name: '沙丘' },
+  { id: 'forest', name: '森林' },
+  { id: 'mountain', name: '山湖' },
+  { id: 'lake', name: '湖面' }
+]
 ---
+
 <details class='wallpaper-picker'>
-  <summary aria-label='切换壁纸'>◈ <span>切换壁纸</span></summary>
-  <div class='wallpaper-panel'><p>换一处风景</p><div class='wallpaper-options'>{wallpapers.map((wallpaper, index) => <button type='button' data-wallpaper={wallpaper.id} aria-pressed={index === 0 ? 'true' : 'false'}><img src={'/wallpapers/' + wallpaper.id + '-thumb.webp'} alt='' width='96' height='60' loading='lazy' /><span>{wallpaper.name}</span></button>)}</div><a href='https://unsplash.com/license' target='_blank' rel='noopener noreferrer'>高清风景来自 Unsplash ↗</a></div>
+  <summary aria-label='切换背景'><span aria-hidden='true'>▧</span> 背景</summary>
+  <div class='wallpaper-panel'>
+    <p>页面背景</p>
+    <div class='wallpaper-options'>
+      {
+        wallpapers.map((wallpaper) => (
+          <button type='button' data-wallpaper={wallpaper.id} aria-pressed='false'>
+            <>
+              <img
+                src={'/wallpapers/' + wallpaper.id + '-thumb.webp'}
+                alt=''
+                width='120'
+                height='70'
+                loading='lazy'
+              />
+              <span>{wallpaper.name}</span>
+            </>
+          </button>
+        ))
+      }
+      <button type='button' data-wallpaper='none' aria-pressed='false'
+        ><span class='wallpaper-plain' aria-hidden='true'></span><span>纯色</span></button
+      >
+    </div>
+    <p class='wallpaper-status' role='status' aria-live='polite'></p>
+    <a href='https://unsplash.com/license' target='_blank' rel='noopener noreferrer'
+      >摄影图片来自 Unsplash ↗</a
+    >
+  </div>
 </details>
 <script>
   const picker = document.querySelector<HTMLDetailsElement>('.wallpaper-picker')!
   const buttons = [...picker.querySelectorAll<HTMLButtonElement>('[data-wallpaper]')]
-  function select(id: string) { document.documentElement.dataset.wallpaper = id; buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.wallpaper === id))) }
-  select(document.documentElement.dataset.wallpaper || 'mountain')
-  buttons.forEach(button => button.addEventListener('click', () => { select(button.dataset.wallpaper!); try { localStorage.setItem('rabbit:wallpaper', button.dataset.wallpaper!) } catch {} picker.open = false }))
-  document.addEventListener('click', event => { if (!picker.contains(event.target as Node)) picker.open = false })
-  document.addEventListener('keydown', event => { if (event.key === 'Escape') picker.open = false })
+  const status = picker.querySelector<HTMLElement>('.wallpaper-status')!
+  const valid = buttons.map((button) => button.dataset.wallpaper!)
+  let sequence = 0
+  function apply(id: string) {
+    document.documentElement.dataset.wallpaper = id
+    buttons.forEach((button) =>
+      button.setAttribute('aria-pressed', String(button.dataset.wallpaper === id))
+    )
+  }
+  apply(
+    valid.includes(document.documentElement.dataset.wallpaper || '')
+      ? document.documentElement.dataset.wallpaper!
+      : 'coast'
+  )
+  buttons.forEach((button) =>
+    button.addEventListener('click', async () => {
+      const id = button.dataset.wallpaper!
+      const token = ++sequence
+      status.textContent = '加载中…'
+      try {
+        if (id !== 'none') {
+          const image = new Image()
+          image.src = '/wallpapers/' + id + '.webp'
+          await image.decode()
+        }
+        if (token !== sequence) return
+        apply(id)
+        try {
+          localStorage.setItem('rabbit:wallpaper', id)
+        } catch {}
+        status.textContent = ''
+        picker.open = false
+        picker.querySelector('summary')!.focus()
+      } catch {
+        if (token === sequence) status.textContent = '图片未能加载，请重试。'
+      }
+    })
+  )
+  document.addEventListener('click', (event) => {
+    if (!picker.contains(event.target as Node)) {
+      picker.open = false
+      ++sequence
+    }
+  })
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && picker.open) {
+      picker.open = false
+      ++sequence
+      picker.querySelector('summary')!.focus()
+    }
+  })
 </script>

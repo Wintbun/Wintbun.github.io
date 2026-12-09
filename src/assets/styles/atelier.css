@@ -591,3 +591,157 @@ body.portal {
     scroll-behavior: auto !important;
   }
 }
+/* Photography stays in the search header; the directory remains a clear reading surface. */
+html {
+  --portal-photo: url('/wallpapers/coast.webp');
+}
+html[data-wallpaper='dunes'] {
+  --portal-photo: url('/wallpapers/dunes.webp');
+}
+html[data-wallpaper='forest'] {
+  --portal-photo: url('/wallpapers/forest.webp');
+}
+html[data-wallpaper='mountain'] {
+  --portal-photo: url('/wallpapers/mountain.webp');
+}
+html[data-wallpaper='lake'] {
+  --portal-photo: url('/wallpapers/lake.webp');
+}
+html[data-wallpaper='none'] {
+  --portal-photo: none;
+}
+.hero-search-area {
+  width: 100%;
+  max-width: none;
+  margin: 24px 0;
+  padding: 30px;
+  min-height: 248px;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: var(--glass-surface);
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(248, 249, 246, 0.98) 0%,
+      rgba(248, 249, 246, 0.93) 34%,
+      rgba(248, 249, 246, 0.35) 72%,
+      rgba(248, 249, 246, 0.06) 100%
+    ),
+    var(--portal-photo);
+  background-size: cover;
+  background-position:
+    center,
+    center 48%;
+}
+.hero-search-area .portal-search {
+  max-width: 620px;
+}
+.dark .hero-search-area {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(24, 32, 27, 0.98) 0%,
+      rgba(24, 32, 27, 0.93) 34%,
+      rgba(24, 32, 27, 0.38) 72%,
+      rgba(24, 32, 27, 0.12) 100%
+    ),
+    var(--portal-photo);
+}
+html[data-wallpaper='none'] .hero-search-area {
+  background-image: none;
+}
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.wallpaper-picker {
+  margin: 0;
+}
+.wallpaper-picker summary {
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 5px;
+  background: var(--glass-solid);
+  border-color: var(--portal-line);
+  color: var(--portal-muted);
+}
+.wallpaper-panel {
+  width: 350px;
+  border-radius: 8px;
+  padding: 16px;
+  border-color: var(--portal-line);
+  box-shadow: 0 12px 40px #18201b18;
+}
+.wallpaper-panel > p {
+  font-size: 12px;
+}
+.wallpaper-options {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+}
+.wallpaper-options button {
+  border-radius: 6px;
+  padding: 3px;
+  color: var(--portal-text);
+}
+.wallpaper-options img,
+.wallpaper-plain {
+  height: 60px;
+  border-radius: 3px;
+  width: 100%;
+  object-fit: cover;
+}
+.wallpaper-options .wallpaper-plain {
+  display: block;
+  background: var(--glass-surface);
+  border: 1px solid var(--portal-line);
+  margin: 0;
+}
+.wallpaper-options span {
+  font-size: 11px;
+}
+.wallpaper-panel .wallpaper-status {
+  margin: 8px 0 0;
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--portal-muted);
+}
+.wallpaper-panel .wallpaper-status:empty {
+  display: none;
+}
+@media (max-width: 600px) {
+  .hero-search-area {
+    padding: 22px 18px;
+    margin-block: 18px;
+    min-height: 230px;
+    background-image:
+      linear-gradient(90deg, rgba(248, 249, 246, 0.96), rgba(248, 249, 246, 0.72)),
+      var(--portal-photo);
+  }
+  .dark .hero-search-area {
+    background-image:
+      linear-gradient(90deg, rgba(24, 32, 27, 0.96), rgba(24, 32, 27, 0.75)), var(--portal-photo);
+  }
+  .hero-search-area h1,
+  .dark .hero-search-area h1 {
+    font-size: 24px;
+  }
+  .hero-shortcuts {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .topbar-right {
+    gap: 12px;
+  }
+  .wallpaper-picker summary {
+    font-size: 11px;
+    padding: 6px 8px;
+  }
+  .wallpaper-picker summary > span {
+    display: inline;
+  }
+  .wallpaper-panel {
+    max-width: calc(100vw - 32px);
+  }
+}

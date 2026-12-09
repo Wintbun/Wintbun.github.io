@@ -5,6 +5,7 @@ import { ThemeProvider } from 'astro-pure/components/basic'
 import BaseHead from '@/components/BaseHead.astro'
 import Icon from '@/components/NavigationIcon.astro'
 import PortalWidgets from '@/components/PortalWidgets.astro'
+import WallpaperPicker from '@/components/WallpaperPicker.astro'
 
 import '@/assets/styles/navigation.css'
 import '@/assets/styles/glass.css'
@@ -54,6 +55,23 @@ const tone = (name: string) =>
     /><ThemeProvider /></head
   >
   <body class='portal'>
+    <script is:inline>
+      try {
+        const saved = localStorage.getItem('rabbit:wallpaper')
+        document.documentElement.dataset.wallpaper = [
+          'coast',
+          'dunes',
+          'forest',
+          'mountain',
+          'lake',
+          'none'
+        ].includes(saved)
+          ? saved
+          : 'coast'
+      } catch {
+        document.documentElement.dataset.wallpaper = 'coast'
+      }
+    </script>
     <a class='skip-link' href='#navigation-content'>跳到网站导航</a>
     <button class='sidebar-backdrop' aria-label='关闭分类菜单' tabindex='-1'></button>
     <aside id='portal-sidebar' class='portal-sidebar' aria-label='网站分类'>
@@ -98,7 +116,9 @@ const tone = (name: string) =>
             ><a href='/'><Icon name='home' size={18} /><span>网站首页</span></a><a href='/blog'
               ><Icon name='book' size={18} /><span>我的文章</span></a
             >
-          </div><a class='topbar-about' href='/about'>关于</a>
+          </div><div class='topbar-right'>
+            <a class='topbar-about' href='/about'>关于</a><WallpaperPicker />
+          </div>
         </div>
         <div class='hero-search-area'>
           <h1>网站导航</h1>
