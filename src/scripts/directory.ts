@@ -98,14 +98,14 @@ function render(section: HTMLElement, append = false) {
   else grid.replaceChildren(fragment)
   const more = section.querySelector<HTMLButtonElement>('.load-more')!
   more.hidden = entries.length <= limit
-  more.firstChild!.textContent = `继续探索 · 还有 ${Math.max(0, entries.length - limit)} 个 `
+  more.firstChild!.textContent = `显示更多 · 还有 ${Math.max(0, entries.length - limit)} 个 `
 }
 async function filter(reset = true) {
   const token = ++revision
   const term = query.value.trim().toLowerCase()
   clear.hidden = !term
   searchStatus.hidden = false
-  searchStatus.textContent = term ? '正在寻找你的下一站…' : '正在整理目录…'
+  searchStatus.textContent = term ? '搜索中…' : '加载中…'
   try {
     const entries = await load()
     if (token !== revision) return

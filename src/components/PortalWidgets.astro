@@ -4,13 +4,13 @@ const cities = ['北京', '天津', '上海', '杭州', '广州', '深圳', '成
 <section class='daily-widgets' aria-label='今日小看板'>
   <article class='daily-card weather-card'>
     <div class='daily-card-heading'><h2><span aria-hidden='true'>☀</span> 城市天气</h2><label><span class='sr-only'>天气城市</span><select id='weather-city'>{cities.map((city, i) => <option value={i}>{city}</option>)}</select></label></div>
-    <div class='weather-main' aria-live='polite'><strong id='weather-temperature'>—<small>°C</small></strong><div><p id='weather-condition'>正在读取天气…</p><p id='weather-range'>今天也要照顾好自己</p></div></div>
+    <div class='weather-main' aria-live='polite'><strong id='weather-temperature'>—<small>°C</small></strong><div><p id='weather-condition'>正在读取天气…</p><p id='weather-range'>今日气温</p></div></div>
     <div class='daily-card-footer'><span id='weather-updated'>城市可切换</span><a href='https://open-meteo.com/' target='_blank' rel='noopener noreferrer'>Open-Meteo ↗</a></div>
   </article>
   <article class='daily-card quote-card'>
     <div class='daily-card-heading'><h2><span aria-hidden='true'>“</span> 每日一句</h2><button id='refresh-quote' type='button' aria-label='换一句诗词'>换一句 ↻</button></div>
-    <div class='daily-quote' aria-live='polite'><p id='daily-quote'>等一阵风，也等一句好诗。</p><span id='quote-author'>正在寻找今日诗句…</span></div>
-    <div class='daily-card-footer'><span id='quote-status'>片刻留白</span><a id='quote-source' href='https://hitokoto.cn/' target='_blank' rel='noopener noreferrer'>一言 ↗</a></div>
+    <div class='daily-quote' aria-live='polite'><p id='daily-quote'>—</p><span id='quote-author'>正在寻找今日诗句…</span></div>
+    <div class='daily-card-footer'><span id='quote-status'>每日诗词</span><a id='quote-source' href='https://hitokoto.cn/' target='_blank' rel='noopener noreferrer'>一言 ↗</a></div>
   </article>
   <article class='daily-card rates-card'>
     <div class='daily-card-heading'><h2><span aria-hidden='true'>↗</span> 参考汇率</h2><span class='rate-base'>1 USD 美元</span></div>
@@ -43,7 +43,7 @@ const cities = ['北京', '天津', '上海', '杭州', '广州', '深圳', '成
     const sequence = ++weatherRequest
     const city = Number(citySelect.value)
     const [latitude, longitude] = cities[city]
-    text('weather-temperature', '— °C'); text('weather-condition', '正在读取天气…'); text('weather-range', '今天也要照顾好自己'); text('weather-updated', '城市可切换')
+    text('weather-temperature', '— °C'); text('weather-condition', '正在读取天气…'); text('weather-range', '今日气温'); text('weather-updated', '城市可切换')
     try {
       const key = 'weather:' + city
       const cached = read<Weather>(key, 30 * 60 * 1000)
@@ -70,10 +70,10 @@ const cities = ['北京', '天津', '上海', '杭州', '广州', '深圳', '成
       const result = data?.day === day ? data.quote : await request<Quote>('https://v1.hitokoto.cn/?c=i&max_length=38')
       if (typeof result.hitokoto !== 'string' || !result.hitokoto.trim()) throw new Error('Invalid quote')
       save('quote', {day, quote: result})
-      text('daily-quote', result.hitokoto.slice(0, 120)); text('quote-author', [result.from_who, result.from ? '《' + result.from + '》' : ''].filter(Boolean).join(' · ').slice(0, 100)); text('quote-status', '把诗意留在日常')
+      text('daily-quote', result.hitokoto.slice(0, 120)); text('quote-author', [result.from_who, result.from ? '《' + result.from + '》' : ''].filter(Boolean).join(' · ').slice(0, 100)); text('quote-status', '每日诗词')
       const source = document.querySelector<HTMLAnchorElement>('#quote-source')!
       source.href = /^[a-f0-9-]{36}$/i.test(result.uuid) ? 'https://hitokoto.cn/?uuid=' + encodeURIComponent(result.uuid) : 'https://hitokoto.cn/'
-    } catch { text('quote-status', '诗句暂未更新，稍后再试'); if (!document.getElementById('quote-author')!.textContent?.includes('《')) { text('daily-quote', '不赶路，也会到达。'); text('quote-author', '小站寄语') } } finally { quoteButton.disabled = false }
+    } catch { text('quote-status', '诗句暂未更新，稍后再试'); if (!document.getElementById('quote-author')!.textContent?.includes('《')) { text('daily-quote', '诗词暂时无法获取。'); text('quote-author', '稍后再试') } } finally { quoteButton.disabled = false }
   }
   quoteButton.addEventListener('click', () => { void quote(true) })
   async function rates() {
@@ -88,5 +88,9 @@ const cities = ['北京', '天津', '上海', '杭州', '广州', '深圳', '成
       text('rate-updated', (selected[0] as Rate).date + ' · 仅供参考')
     } catch { text('rate-updated', '汇率暂时无法获取，稍后重试') }
   }
-  void weather(); void quote(); void rates()
+  const panel = document.querySelector<HTMLDetailsElement>('.daily-panel')
+  let started = false
+  function start() { if (started) return; started = true; void weather(); void quote(); void rates() }
+  if (!panel || panel.open) start()
+  panel?.addEventListener('toggle', () => { if (panel.open) start() })
 </script>
