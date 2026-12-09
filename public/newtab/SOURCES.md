@@ -13,3 +13,12 @@
 背景复用本站 public/wallpapers 的 lake.webp 与 forest.webp。原始照片与 Unsplash 许可见 ../wallpapers/SOURCES.md。
 
 用户的收藏、便签、待办与偏好仍保存在当前浏览器，不写入仓库。
+
+## 第三方壁纸目录
+
+- 必应：使用必应每日图片接口 https://www.bing.com/HPImageArchive.aspx 获取近 8 日目录；保留每张图片的版权信息和原始来源链接。
+- Wallhaven：使用 https://wallhaven.cc/api/v1/search 获取月度热门，固定 purity=100 且再次筛选 purity=sfw；展示原始作品页，不代理或重新托管原图。
+- Deepin 静态与动态：来自 https://github.com/linuxdeepin/deepin-wallpapers 的 deepin/ 与 deepin-livewallpapers/；原作者为 Deepin Technology Co., Ltd.，许可见该仓库 LICENSE（CC BY 4.0），不使用 nonfree 目录。构建时可能生成缩小、裁切的预览图；原图和视频直接从官方仓库加载。
+- 自定义文件只保存在当前浏览器，视频使用 IndexedDB，不写入备份或仓库。
+
+同源目录由 scripts/refresh-newtab-wallpapers.mjs 在发布前更新，发布工作流每 6 小时触发一次；来源暂不可用时保留上次成功的目录并显示状态。GitHub 定时任务的实际执行时间可能延迟。

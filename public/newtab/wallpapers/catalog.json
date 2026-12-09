@@ -1,0 +1,591 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-09T06:48:20.537Z",
+  "providers": {
+    "wallhaven": {
+      "title": "Wallhaven",
+      "sourceUrl": "https://wallhaven.cc/",
+      "updatedAt": "2026-12-09T06:48:20.537Z",
+      "items": [
+        {
+          "id": "wallhaven-9oe8yd",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 3840x1634",
+          "url": "https://w.wallhaven.cc/full/9o/wallhaven-9oe8yd.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/9o/9oe8yd.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/9oe8yd",
+          "credit": "Wallhaven · SFW",
+          "resolution": "3840x1634"
+        },
+        {
+          "id": "wallhaven-zp2zjy",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 3840x2160",
+          "url": "https://w.wallhaven.cc/full/zp/wallhaven-zp2zjy.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/zp/zp2zjy.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/zp2zjy",
+          "credit": "Wallhaven · SFW",
+          "resolution": "3840x2160"
+        },
+        {
+          "id": "wallhaven-21j38m",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 5599x3149",
+          "url": "https://w.wallhaven.cc/full/21/wallhaven-21j38m.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/21/21j38m.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/21j38m",
+          "credit": "Wallhaven · SFW",
+          "resolution": "5599x3149"
+        },
+        {
+          "id": "wallhaven-5y6kl1",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 3085x4047",
+          "url": "https://w.wallhaven.cc/full/5y/wallhaven-5y6kl1.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/5y/5y6kl1.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/5y6kl1",
+          "credit": "Wallhaven · SFW",
+          "resolution": "3085x4047"
+        },
+        {
+          "id": "wallhaven-gwv563",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 3840x2400",
+          "url": "https://w.wallhaven.cc/full/gw/wallhaven-gwv563.png",
+          "thumb": "https://th.wallhaven.cc/lg/gw/gwv563.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/gwv563",
+          "credit": "Wallhaven · SFW",
+          "resolution": "3840x2400"
+        },
+        {
+          "id": "wallhaven-3qg3w3",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 3840x1800",
+          "url": "https://w.wallhaven.cc/full/3q/wallhaven-3qg3w3.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/3q/3qg3w3.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/3qg3w3",
+          "credit": "Wallhaven · SFW",
+          "resolution": "3840x1800"
+        },
+        {
+          "id": "wallhaven-k8rkzq",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 4000x2471",
+          "url": "https://w.wallhaven.cc/full/k8/wallhaven-k8rkzq.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/k8/k8rkzq.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/k8rkzq",
+          "credit": "Wallhaven · SFW",
+          "resolution": "4000x2471"
+        },
+        {
+          "id": "wallhaven-e8r3qo",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 3840x2160",
+          "url": "https://w.wallhaven.cc/full/e8/wallhaven-e8r3qo.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/e8/e8r3qo.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/e8r3qo",
+          "credit": "Wallhaven · SFW",
+          "resolution": "3840x2160"
+        },
+        {
+          "id": "wallhaven-rqwpmj",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 3840x2160",
+          "url": "https://w.wallhaven.cc/full/rq/wallhaven-rqwpmj.png",
+          "thumb": "https://th.wallhaven.cc/lg/rq/rqwpmj.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/rqwpmj",
+          "credit": "Wallhaven · SFW",
+          "resolution": "3840x2160"
+        },
+        {
+          "id": "wallhaven-d82w6j",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 6144x3460",
+          "url": "https://w.wallhaven.cc/full/d8/wallhaven-d82w6j.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/d8/d82w6j.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/d82w6j",
+          "credit": "Wallhaven · SFW",
+          "resolution": "6144x3460"
+        },
+        {
+          "id": "wallhaven-xew7po",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 4211x2160",
+          "url": "https://w.wallhaven.cc/full/xe/wallhaven-xew7po.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/xe/xew7po.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/xew7po",
+          "credit": "Wallhaven · SFW",
+          "resolution": "4211x2160"
+        },
+        {
+          "id": "wallhaven-qr5oed",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 1920x1080",
+          "url": "https://w.wallhaven.cc/full/qr/wallhaven-qr5oed.png",
+          "thumb": "https://th.wallhaven.cc/lg/qr/qr5oed.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/qr5oed",
+          "credit": "Wallhaven · SFW",
+          "resolution": "1920x1080"
+        },
+        {
+          "id": "wallhaven-6l7wp7",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 2560x1440",
+          "url": "https://w.wallhaven.cc/full/6l/wallhaven-6l7wp7.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/6l/6l7wp7.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/6l7wp7",
+          "credit": "Wallhaven · SFW",
+          "resolution": "2560x1440"
+        },
+        {
+          "id": "wallhaven-qr5ld5",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 3840x2160",
+          "url": "https://w.wallhaven.cc/full/qr/wallhaven-qr5ld5.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/qr/qr5ld5.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/qr5ld5",
+          "credit": "Wallhaven · SFW",
+          "resolution": "3840x2160"
+        },
+        {
+          "id": "wallhaven-9oer21",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 3956x7016",
+          "url": "https://w.wallhaven.cc/full/9o/wallhaven-9oer21.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/9o/9oer21.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/9oer21",
+          "credit": "Wallhaven · SFW",
+          "resolution": "3956x7016"
+        },
+        {
+          "id": "wallhaven-w5wdvq",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 3840x2160",
+          "url": "https://w.wallhaven.cc/full/w5/wallhaven-w5wdvq.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/w5/w5wdvq.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/w5wdvq",
+          "credit": "Wallhaven · SFW",
+          "resolution": "3840x2160"
+        },
+        {
+          "id": "wallhaven-po5wq9",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 3840x2160",
+          "url": "https://w.wallhaven.cc/full/po/wallhaven-po5wq9.png",
+          "thumb": "https://th.wallhaven.cc/lg/po/po5wq9.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/po5wq9",
+          "credit": "Wallhaven · SFW",
+          "resolution": "3840x2160"
+        },
+        {
+          "id": "wallhaven-k8rzqd",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 3840x2160",
+          "url": "https://w.wallhaven.cc/full/k8/wallhaven-k8rzqd.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/k8/k8rzqd.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/k8rzqd",
+          "credit": "Wallhaven · SFW",
+          "resolution": "3840x2160"
+        },
+        {
+          "id": "wallhaven-po5ykj",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 3500x2090",
+          "url": "https://w.wallhaven.cc/full/po/wallhaven-po5ykj.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/po/po5ykj.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/po5ykj",
+          "credit": "Wallhaven · SFW",
+          "resolution": "3500x2090"
+        },
+        {
+          "id": "wallhaven-7jmw39",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 3840x2160",
+          "url": "https://w.wallhaven.cc/full/7j/wallhaven-7jmw39.png",
+          "thumb": "https://th.wallhaven.cc/lg/7j/7jmw39.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/7jmw39",
+          "credit": "Wallhaven · SFW",
+          "resolution": "3840x2160"
+        },
+        {
+          "id": "wallhaven-6l7zpl",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 3840x2160",
+          "url": "https://w.wallhaven.cc/full/6l/wallhaven-6l7zpl.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/6l/6l7zpl.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/6l7zpl",
+          "credit": "Wallhaven · SFW",
+          "resolution": "3840x2160"
+        },
+        {
+          "id": "wallhaven-21jo2y",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 6144x3456",
+          "url": "https://w.wallhaven.cc/full/21/wallhaven-21jo2y.png",
+          "thumb": "https://th.wallhaven.cc/lg/21/21jo2y.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/21jo2y",
+          "credit": "Wallhaven · SFW",
+          "resolution": "6144x3456"
+        },
+        {
+          "id": "wallhaven-xew98d",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 6688x3762",
+          "url": "https://w.wallhaven.cc/full/xe/wallhaven-xew98d.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/xe/xew98d.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/xew98d",
+          "credit": "Wallhaven · SFW",
+          "resolution": "6688x3762"
+        },
+        {
+          "id": "wallhaven-8gpr5j",
+          "type": "image",
+          "provider": "wallhaven",
+          "title": "Wallhaven · 3840x2160",
+          "url": "https://w.wallhaven.cc/full/8g/wallhaven-8gpr5j.jpg",
+          "thumb": "https://th.wallhaven.cc/lg/8g/8gpr5j.jpg",
+          "sourceUrl": "https://wallhaven.cc/w/8gpr5j",
+          "credit": "Wallhaven · SFW",
+          "resolution": "3840x2160"
+        }
+      ]
+    },
+    "deepin": {
+      "title": "Deepin",
+      "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers",
+      "updatedAt": "2026-12-09T06:48:20.537Z",
+      "items": [
+        {
+          "id": "deepin-8207d6973110",
+          "type": "image",
+          "provider": "deepin",
+          "title": "hazy color dark",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/hazy-color-dark.jpg",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/hazy-color-dark.jpg",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin/hazy-color-dark.jpg",
+          "credit": "Deepin · CC BY 4.0"
+        },
+        {
+          "id": "deepin-a70720973c51",
+          "type": "image",
+          "provider": "deepin",
+          "title": "hazy color light",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/hazy-color-light.jpg",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/hazy-color-light.jpg",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin/hazy-color-light.jpg",
+          "credit": "Deepin · CC BY 4.0"
+        },
+        {
+          "id": "deepin-1f0ae0a9015f",
+          "type": "image",
+          "provider": "deepin",
+          "title": "flow light",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/flow-light.png",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/flow-light.png",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin/flow-light.png",
+          "credit": "Deepin · CC BY 4.0"
+        },
+        {
+          "id": "deepin-fe64cbf8fe56",
+          "type": "image",
+          "provider": "deepin",
+          "title": "organic glass light",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/organic-glass-light.jpg",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/organic-glass-light.jpg",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin/organic-glass-light.jpg",
+          "credit": "Deepin · CC BY 4.0"
+        },
+        {
+          "id": "deepin-583fd5b47ee2",
+          "type": "image",
+          "provider": "deepin",
+          "title": "Colorful Abstraction01",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/Colorful-Abstraction01.jpg",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/Colorful-Abstraction01.jpg",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin/Colorful-Abstraction01.jpg",
+          "credit": "Deepin · CC BY 4.0"
+        },
+        {
+          "id": "deepin-697de8b72512",
+          "type": "image",
+          "provider": "deepin",
+          "title": "Glossy Gradient",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/Glossy-Gradient.jpg",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/Glossy-Gradient.jpg",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin/Glossy-Gradient.jpg",
+          "credit": "Deepin · CC BY 4.0"
+        },
+        {
+          "id": "deepin-b9f7bf4333e0",
+          "type": "image",
+          "provider": "deepin",
+          "title": "Colorful Abstraction03",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/Colorful-Abstraction03.jpg",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/Colorful-Abstraction03.jpg",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin/Colorful-Abstraction03.jpg",
+          "credit": "Deepin · CC BY 4.0"
+        },
+        {
+          "id": "deepin-0ac1f5f75093",
+          "type": "image",
+          "provider": "deepin",
+          "title": "Colorful Abstraction02",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/Colorful-Abstraction02.jpg",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/Colorful-Abstraction02.jpg",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin/Colorful-Abstraction02.jpg",
+          "credit": "Deepin · CC BY 4.0"
+        },
+        {
+          "id": "deepin-03262d156de6",
+          "type": "image",
+          "provider": "deepin",
+          "title": "organic glass dark",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/organic-glass-dark.jpg",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/organic-glass-dark.jpg",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin/organic-glass-dark.jpg",
+          "credit": "Deepin · CC BY 4.0"
+        },
+        {
+          "id": "deepin-2b231071f41d",
+          "type": "image",
+          "provider": "deepin",
+          "title": "macaron light",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/macaron-light.png",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/macaron-light.png",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin/macaron-light.png",
+          "credit": "Deepin · CC BY 4.0"
+        },
+        {
+          "id": "deepin-4af8c96ba6f5",
+          "type": "image",
+          "provider": "deepin",
+          "title": "square dark",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/square-dark.jpg",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/square-dark.jpg",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin/square-dark.jpg",
+          "credit": "Deepin · CC BY 4.0"
+        },
+        {
+          "id": "deepin-b5e3c2ffe09e",
+          "type": "image",
+          "provider": "deepin",
+          "title": "macaron dark",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/macaron-dark.png",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/macaron-dark.png",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin/macaron-dark.png",
+          "credit": "Deepin · CC BY 4.0"
+        },
+        {
+          "id": "deepin-26df83603d2a",
+          "type": "image",
+          "provider": "deepin",
+          "title": "square light",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/square-light.jpg",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/square-light.jpg",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin/square-light.jpg",
+          "credit": "Deepin · CC BY 4.0"
+        },
+        {
+          "id": "deepin-caee1e7612f4",
+          "type": "image",
+          "provider": "deepin",
+          "title": "deepin theme 3",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/deepin-theme-3.jpg",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/deepin-theme-3.jpg",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin/deepin-theme-3.jpg",
+          "credit": "Deepin · CC BY 4.0"
+        },
+        {
+          "id": "deepin-62c0c4d9975d",
+          "type": "image",
+          "provider": "deepin",
+          "title": "flow dark",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/flow-dark.png",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin/flow-dark.png",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin/flow-dark.png",
+          "credit": "Deepin · CC BY 4.0"
+        }
+      ]
+    },
+    "dynamic": {
+      "title": "动态壁纸",
+      "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/tree/master/deepin-livewallpapers",
+      "updatedAt": "2026-12-09T06:48:20.537Z",
+      "items": [
+        {
+          "id": "deepin-live-0721359b6c78",
+          "type": "video",
+          "provider": "dynamic",
+          "title": "林间营火",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin-livewallpapers/Campfire_Camping_In_The_Forest.mp4",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin-livewallpapers/thumbnails/Campfire_Camping_In_The_Forest.png",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin-livewallpapers/Campfire_Camping_In_The_Forest.mp4",
+          "credit": "Deepin · CC BY 4.0",
+          "size": 25214879
+        },
+        {
+          "id": "deepin-live-e287cabf73f9",
+          "type": "video",
+          "provider": "dynamic",
+          "title": "星云",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin-livewallpapers/Cosmic_Galaxy_Nebula.mp4",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin-livewallpapers/thumbnails/Cosmic_Galaxy_Nebula.png",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin-livewallpapers/Cosmic_Galaxy_Nebula.mp4",
+          "credit": "Deepin · CC BY 4.0",
+          "size": 40833861
+        },
+        {
+          "id": "deepin-live-0d20611a4a0b",
+          "type": "video",
+          "provider": "dynamic",
+          "title": "深海",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin-livewallpapers/Sailfish_In_The_Deep_Sea.mp4",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin-livewallpapers/thumbnails/Sailfish_In_The_Deep_Sea.png",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin-livewallpapers/Sailfish_In_The_Deep_Sea.mp4",
+          "credit": "Deepin · CC BY 4.0",
+          "size": 25692190
+        },
+        {
+          "id": "deepin-live-8c82ea167b2b",
+          "type": "video",
+          "provider": "dynamic",
+          "title": "夏夜",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin-livewallpapers/Summer_Night_Breeze.mp4",
+          "thumb": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin-livewallpapers/thumbnails/Summer_Night_Breeze.png",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin-livewallpapers/Summer_Night_Breeze.mp4",
+          "credit": "Deepin · CC BY 4.0",
+          "size": 25230782
+        },
+        {
+          "id": "deepin-live-c8042dfed3fb",
+          "type": "video",
+          "provider": "dynamic",
+          "title": "Deepin 动态背景",
+          "url": "https://raw.githubusercontent.com/linuxdeepin/deepin-wallpapers/master/deepin-livewallpapers/default.mp4",
+          "thumb": "assets/forest.webp",
+          "sourceUrl": "https://github.com/linuxdeepin/deepin-wallpapers/blob/master/deepin-livewallpapers/default.mp4",
+          "credit": "Deepin · CC BY 4.0",
+          "size": 33102809
+        }
+      ]
+    },
+    "bing": {
+      "title": "必应壁纸",
+      "sourceUrl": "https://www.bing.com/",
+      "updatedAt": "2026-12-09T06:48:20.537Z",
+      "items": [
+        {
+          "id": "bing-20261208",
+          "type": "image",
+          "provider": "bing",
+          "title": "历史的金色光芒",
+          "date": "20261209",
+          "url": "https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg",
+          "thumb": "https://www.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_640x360.jpg",
+          "sourceUrl": "https://www.bing.com/search?q=%E9%98%BF%E6%B3%A2%E7%BD%97%E7%A5%9E%E5%BA%99+%E5%AE%89%E5%A1%94%E5%88%A9%E4%BA%9A&form=hpcapt&mkt=zh-cn",
+          "credit": "阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)"
+        },
+        {
+          "id": "bing-20261207",
+          "type": "image",
+          "provider": "bing",
+          "title": "北极光之舞",
+          "date": "20261208",
+          "url": "https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg",
+          "thumb": "https://www.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_640x360.jpg",
+          "sourceUrl": "https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E6%A0%91&form=hpcapt&mkt=zh-cn",
+          "credit": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)"
+        },
+        {
+          "id": "bing-20261206",
+          "type": "image",
+          "provider": "bing",
+          "title": "冬日的静谧雪境",
+          "date": "20261207",
+          "url": "https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg",
+          "thumb": "https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_640x360.jpg",
+          "sourceUrl": "https://www.bing.com/search?q=%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94&form=hpcapt&mkt=zh-cn",
+          "credit": "喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)"
+        },
+        {
+          "id": "bing-20261205",
+          "type": "image",
+          "provider": "bing",
+          "title": "童话般的全景",
+          "date": "20261206",
+          "url": "https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg",
+          "thumb": "https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_640x360.jpg",
+          "sourceUrl": "https://www.bing.com/search?q=%E6%B8%94%E4%BA%BA%E5%A0%A1&form=hpcapt&mkt=zh-cn",
+          "credit": "俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)"
+        },
+        {
+          "id": "bing-20261204",
+          "type": "image",
+          "provider": "bing",
+          "title": "水岸边的生命",
+          "date": "20261205",
+          "url": "https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg",
+          "thumb": "https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_640x360.jpg",
+          "sourceUrl": "https://www.bing.com/search?q=%E9%B2%8D%E6%9B%BC%E6%B5%B7%E6%BB%A9%E7%BA%A2%E6%A0%91%E6%9E%97%E8%BF%90%E6%B2%B3+%E8%90%A8%E5%B0%BC%E8%B4%9D%E5%B0%94%E5%B2%9B+%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E5%B7%9E&form=hpcapt&mkt=zh-cn",
+          "credit": "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)"
+        },
+        {
+          "id": "bing-20261203",
+          "type": "image",
+          "provider": "bing",
+          "title": "让野外的斑点身影长存",
+          "date": "20261204",
+          "url": "https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1080.jpg",
+          "thumb": "https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_640x360.jpg",
+          "sourceUrl": "https://www.bing.com/search?q=%E5%9B%BD%E9%99%85%E7%8C%8E%E8%B1%B9%E6%97%A5&form=hpcapt&mkt=zh-cn",
+          "credit": "雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)"
+        },
+        {
+          "id": "bing-20261202",
+          "type": "image",
+          "provider": "bing",
+          "title": "扎根历史",
+          "date": "20261203",
+          "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_1920x1080.jpg",
+          "thumb": "https://www.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_640x360.jpg",
+          "sourceUrl": "https://www.bing.com/search?q=%E4%BC%A6%E6%BB%95%E6%B3%A2%E5%B0%94%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn",
+          "credit": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)"
+        },
+        {
+          "id": "bing-20261201",
+          "type": "image",
+          "provider": "bing",
+          "title": "瓦莱塔的黎明",
+          "date": "20261202",
+          "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg",
+          "thumb": "https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_640x360.jpg",
+          "sourceUrl": "https://www.bing.com/search?q=%E7%93%A6%E8%8E%B1%E5%A1%94+%E9%A9%AC%E8%80%B3%E4%BB%96&form=hpcapt&mkt=zh-cn",
+          "credit": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)"
+        }
+      ]
+    }
+  }
+}

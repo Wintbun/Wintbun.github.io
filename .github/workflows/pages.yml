@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
 
 permissions:
   contents: read
@@ -27,6 +29,8 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
       - run: npm ci
+      - name: 更新新标签页壁纸目录
+        run: node scripts/refresh-newtab-wallpapers.mjs
       - name: 生成网站
         run: npm run build
         env:
